@@ -1,0 +1,21 @@
+name: Vergenta Visual Load Report
+description: Build and run the Vergenta C analyzer to create a Markdown screen eye-strain report.
+inputs:
+  input-dir:
+    description: Directory containing profile.csv and/or session.csv
+    required: false
+    default: .vergenta
+  output:
+    description: Markdown report path
+    required: false
+    default: VERGENTA-REPORT.md
+runs:
+  using: composite
+  steps:
+    - name: Build Vergenta
+      shell: bash
+      run: make
+      working-directory: ${{ github.action_path }}
+    - name: Run Vergenta analyzer
+      shell: bash
+      run: ${{ github.action_path }}/vergenta --input "${{ inputs.input-dir }}" --output "${{ inputs.output }}"

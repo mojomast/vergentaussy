@@ -1,0 +1,27 @@
+key,value
+device,laptop
+task,spreadsheet review
+duration_minutes,150
+uninterrupted_minutes,70
+distance_cm,38
+font_size,small
+glare,moderate
+room_brightness,bright
+contrast,high contrast dark theme
+posture,couch slouch
+dryness,moderate
+burning,mild
+watering,none
+blur,mild
+refocus_trouble,mild
+double_vision,none
+headache,mild
+eye_ache,mild
+neck_strain,moderate
+light_sensitivity,none
+new_vision_change,no
+pain,none
+injury,no
+severe_headache,no
+flashes_floaters,no
+neuro_symptoms,no
