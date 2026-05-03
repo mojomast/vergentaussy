@@ -16,4 +16,4 @@ test: $(TEST_SRC) vergenta.h greatest.h
 	./test_runner
 
 clean:
-	rm -f $(TARGET) test_runner *.o .built VERGENTA-REPORT.md
+	rm -f $(TARGET) test_runner *.o VERGENTA-REPORT.md
